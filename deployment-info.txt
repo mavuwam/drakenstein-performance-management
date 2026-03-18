@@ -1,0 +1,8 @@
+Deployment Information
+======================
+Date: Tue Feb 24 12:47:15 SAST 2026
+S3 Bucket: drakenstein-performance-mgmt
+S3 Website URL: http://drakenstein-performance-mgmt.s3-website-us-east-1.amazonaws.com
+CloudFront Distribution ID: EI67R4ZLVTKU1
+CloudFront URL: https://d24iqwxaona5wb.cloudfront.net
+Region: us-east-1
